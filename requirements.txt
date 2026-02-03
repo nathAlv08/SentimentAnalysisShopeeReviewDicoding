@@ -1,0 +1,9 @@
+pandas
+numpy
+google-play-scraper
+scikit-learn
+tensorflow
+matplotlib
+nltk
+Sastrawi
+swifter
