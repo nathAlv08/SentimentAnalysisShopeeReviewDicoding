@@ -1,0 +1,2 @@
+# SentimentAnalysisShopeeReviewDicoding
+For Dicoding Sentiment Analysis Submission
